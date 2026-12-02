@@ -408,7 +408,7 @@ p.sub{font-size:19px;line-height:30px;color:var(--t2);margin:20px 0 0;max-width:
 .pc-range::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--cian);box-shadow:0 0 0 6px rgba(29,216,251,.18),0 6px 18px rgba(0,0,0,.5)}
 .pc-range::-moz-range-thumb{box-sizing:border-box;width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--cian);box-shadow:0 0 0 6px rgba(29,216,251,.18)}
 .pc-ticks{position:relative;height:18px;margin-top:12px;font-size:12px;color:var(--mut);font-weight:500}
-.pc-ticks span{position:absolute;top:0;left:calc(13px + (100% - 26px) * var(--i) / 7);transform:translateX(-50%);white-space:nowrap;cursor:pointer}
+.pc-ticks span{position:absolute;top:0;left:calc(13px + (100% - 26px) * var(--i) / 8);transform:translateX(-50%);white-space:nowrap;cursor:pointer}
 .pc-ticks span.on{color:var(--ink)}
 .plan .pr span{transition:opacity .2s}
 .plan .gratis{color:var(--verde)}
@@ -1121,17 +1121,17 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document
       <div class="pc-top">
         <div>
           <label class="pc-l" for="pcRange">¿Cuántas ventas hacés por mes en Mercado Libre?</label>
-          <div class="pc-v num" id="pcVol">Hasta 1.000 ventas</div>
+          <div class="pc-v num" id="pcVol">Hasta 900 ventas</div>
         </div>
         <div class="seg" role="group" aria-label="Moneda"><button type="button" aria-pressed="true" data-mon="ars">Pesos</button><button type="button" aria-pressed="false" data-mon="usd">Dólares</button></div>
       </div>
-      <input type="range" class="pc-range" id="pcRange" min="0" max="7" step="1" value="3" aria-valuetext="Hasta 1.000 ventas por mes">
-      <div class="pc-ticks num" aria-hidden="true"><span style="--i:0" data-k="0">50</span><span style="--i:1" data-k="1">100</span><span style="--i:2" data-k="2">500</span><span style="--i:3" data-k="3">1.000</span><span style="--i:4" data-k="4">2.500</span><span style="--i:5" data-k="5">5.000</span><span style="--i:6" data-k="6">10.000</span><span style="--i:7" data-k="7">15.000</span></div>
+      <input type="range" class="pc-range" id="pcRange" min="0" max="8" step="1" value="2" aria-valuetext="Hasta 900 ventas por mes">
+      <div class="pc-ticks num" aria-hidden="true"><span style="--i:0" data-k="0">50</span><span style="--i:1" data-k="1">300</span><span style="--i:2" data-k="2">900</span><span style="--i:3" data-k="3">2.500</span><span style="--i:4" data-k="4">5.000</span><span style="--i:5" data-k="5">10.000</span><span style="--i:6" data-k="6">25.000</span><span style="--i:7" data-k="7">50.000</span><span style="--i:8" data-k="8">100.000</span></div>
     </div>
     <div class="precios">
       <div class="plan">
         <h3>Base</h3>
-        <p class="pr num"><span id="prBase">$ 139.999</span> <small>por mes</small></p>
+        <p class="pr num"><span id="prBase">$ 63.999</span> <small>por mes</small></p>
         <p class="d" id="pdBase">Todo para saber cuánto ganás, venta por venta.</p>
         <ul>
           <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Ganancia en tiempo real</li>
@@ -1147,7 +1147,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document
       <div class="plan rec">
         <span class="tag">Recomendado</span>
         <h3>Advanced</h3>
-        <p class="pr num"><span id="prAdv">$ 211.999</span> <small>por mes</small></p>
+        <p class="pr num"><span id="prAdv">$ 97.999</span> <small>por mes</small></p>
         <p class="d" id="pdAdv">Para los que invierten en publicidad y venden por Full.</p>
         <ul>
           <li><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Todo lo del plan Base</li>
@@ -1158,7 +1158,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document
       </div>
     </div>
     <p class="prueba">Probás 7 días gratis con todo lo de Advanced. Después elegís el plan y pagás con Mercado Pago, con débito automático cada mes. Hasta 50 ventas por mes es gratis.</p>
-    <p class="nota">¿Vendés más de 15.000 por mes o tenés varias cuentas de Mercado Libre? <a href="mailto:ventas@smartmetrics.com.ar?subject=Plan%20a%20medida%20de%20Smart%20Metrics" id="aMedida">Escribinos a ventas@smartmetrics.com.ar</a> y armamos un plan a tu medida.</p>
+    <p class="nota">¿Vendés más de 100.000 por mes o tenés varias cuentas de Mercado Libre? <a href="mailto:ventas@smartmetrics.com.ar?subject=Plan%20a%20medida%20de%20Smart%20Metrics" id="aMedida">Escribinos a ventas@smartmetrics.com.ar</a> y armamos un plan a tu medida.</p>
   </div>
 </section>
 
@@ -1818,10 +1818,10 @@ document.querySelectorAll('[data-demo]').forEach(function(b){
 });
 
 /* ---------- precio según las ventas ---------- */
-var TRAMOS = [50, 100, 500, 1000, 2500, 5000, 10000, 15000];
+var TRAMOS = [50, 300, 900, 2500, 5000, 10000, 25000, 50000, 100000];
 var PRECIO = {
-  usd: {base:[0, 17.99, 44.99, 89.99, 134.99, 179.99, 269.99, 359.99], adv:[0, 27.99, 67.99, 135.99, 202.99, 270.99, 405.99, 540.99]},
-  ars: {base:[0, 26999, 69999, 139999, 210999, 281999, 422999, 563999], adv:[0, 42999, 105999, 211999, 317999, 423999, 635999, 847999]}
+  usd: {base:[0, 14.99, 38.99, 78.99, 118.99, 158.99, 238.99, 318.99, 438.99], adv:[0, 23.99, 59.99, 119.99, 179.99, 239.99, 359.99, 479.99, 659.99]},
+  ars: {base:[0, 24999, 63999, 128999, 193999, 258999, 389999, 519999, 715999], adv:[0, 38999, 97999, 195999, 292999, 390999, 586999, 781999, 1075999]}
 };
 var mon = 'ars', rng = document.getElementById('pcRange');
 function precio(v){ if (!v) return '<span class="gratis">Gratis</span>'; return mon === 'usd' ? 'US$ ' + v.toFixed(2).replace('.', ',') : '$ ' + miles(v); }
@@ -1829,7 +1829,7 @@ function pintarPrecio(){
   var k = +rng.value, n = TRAMOS[k], t = 'Hasta ' + miles(n) + ' ventas';
   txt('pcVol', t);
   rng.setAttribute('aria-valuetext', t + ' por mes');
-  rng.style.setProperty('--p', 'calc(13px + (100% - 26px) * ' + k + ' / 7)');
+  rng.style.setProperty('--p', 'calc(13px + (100% - 26px) * ' + k + ' / 8)');
   document.querySelectorAll('.pc-ticks span').forEach(function(t, j){ t.classList.toggle('on', j === k); });
   document.getElementById('prBase').innerHTML = precio(PRECIO[mon].base[k]);
   document.getElementById('prAdv').innerHTML = precio(PRECIO[mon].adv[k]);
